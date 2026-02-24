@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Quiz Application</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        .header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 28px;
+        }
+
+        /* Layout */
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+
+        /* Navigation */
+        .nav {
+            width: 20%;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        .nav a {
+            display: block;
+            padding: 10px;
+            margin-bottom: 10px;
+            background-color: #ddd;
+            text-decoration: none;
+            color: black;
+            border-radius: 5px;
+        }
+
+        .nav a:hover {
+            background-color: #bbb;
+        }
+
+        /* Content */
+        .content {
+            width: 80%;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        form input, form select, form textarea {
+            margin-bottom: 10px;
+            padding: 5px;
+            width: 50%;
+        }
+
+        input[type="submit"], input[type="reset"] {
+            width: auto;
+            padding: 8px 15px;
+        }
+
+    </style>
+
+    <script>
+        function showPage(pageId) {
+            document.getElementById("login").style.display = "none";
+            document.getElementById("quiz").style.display = "none";
+            document.getElementById("register").style.display = "none";
+
+            document.getElementById(pageId).style.display = "block";
+        }
+    </script>
+</head>
+
+<body>
+
+    <div class="header">
+        ONLINE QUIZ APPLICATION
+    </div>
+
+    <div class="container">
+
+        <!-- Navigation -->
+        <div class="nav">
+            <a href="#" onclick="showPage('login')">Login</a>
+            <a href="#" onclick="showPage('quiz')">Quiz</a>
+            <a href="#" onclick="showPage('register')">Registration</a>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+
+            <!-- Login Page -->
+            <div id="login">
+                <h2>Login Page</h2>
+                <form>
+                    Username:<br>
+                    <input type="text" name="username"><br>
+
+                    Password:<br>
+                    <input type="password" name="password"><br>
+
+                    <input type="submit" value="Login">
+                </form>
+            </div>
+
+            <!-- Quiz Page -->
+            <div id="quiz" style="display:none;">
+                <h2>Quiz Questions</h2>
+
+                <table>
+                    <tr>
+                        <th>Q.No</th>
+                        <th>Question</th>
+                        <th>Correct Marks</th>
+                        <th>Wrong Marks</th>
+                    </tr>
+
+                    <tr>
+                        <td>1</td>
+                        <td>What does HTML stand for?</td>
+                        <td>10</td>
+                        <td>-2</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>What is the use of CSS?</td>
+                        <td>10</td>
+                        <td>-2</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Define ordered list.</td>
+                        <td>10</td>
+                        <td>-2</td>
+                    </tr>
+
+                </table>
+            </div>
+
+            <!-- Registration Page -->
+            <div id="register" style="display:none;">
+                <h2>Registration Page</h2>
+                <form>
+                    Name:<br>
+                    <input type="text" name="name"><br>
+
+                    Email:<br>
+                    <input type="email" name="email"><br>
+
+                    Password:<br>
+                    <input type="password" name="password"><br>
+
+                    Gender:<br>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <br><br>
+
+                    Course:<br>
+                    <select>
+                        <option>BCA</option>
+                        <option>BSc</option>
+                        <option>BTech</option>
+                    </select><br>
+
+                    Address:<br>
+                    <textarea rows="4"></textarea><br>
+
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Reset">
+                </form>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Quiz Application</title>
+</head>
+<body>
+
+    <h1>Online Quiz Application</h1>
+
+    <form action="submit.html" method="POST" id="quizForm">
+
+        <!-- Participant Details -->
+        <h3>Participant Details</h3>
+
+        <label>Name:</label><br>
+        <input type="text" name="participant_name" 
+               placeholder="Enter your name" required>
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" 
+               placeholder="Enter your email" required>
+        <br><br>
+
+        <!-- Quiz Questions -->
+        <h3>Quiz Questions</h3>
+
+        <!-- Question 1 -->
+        <p>1. Which language is used to create web pages?</p>
+        <input type="radio" name="q1" value="Python" required> Python<br>
+        <input type="radio" name="q1" value="HTML"> HTML<br>
+        <input type="radio" name="q1" value="C++"> C++<br><br>
+
+        <!-- Question 2 -->
+        <p>2. Which tag is used to create a hyperlink in HTML?</p>
+        <input type="radio" name="q2" value="link" required> &lt;link&gt;<br>
+        <input type="radio" name="q2" value="a"> &lt;a&gt;<br>
+        <input type="radio" name="q2" value="href"> &lt;href&gt;<br><br>
+
+        <!-- Question 3 -->
+        <p>3. Which method is commonly used to send form data securely?</p>
+        <input type="radio" name="q3" value="GET" required> GET<br>
+        <input type="radio" name="q3" value="POST"> POST<br>
+        <input type="radio" name="q3" value="PUT"> PUT<br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit Quiz">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>

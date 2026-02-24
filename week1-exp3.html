@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anchor and Iframe Example</title>
+</head>
+<body>
+
+    <h1>Displaying Image Using Anchor and Iframe</h1>
+
+    <!-- Anchor link to load content into iframe -->
+    <a href="#" onclick="document.getElementById('myframe').srcdoc=
+    '<!DOCTYPE html>\
+    <html>\
+    <head><title>Image Page</title></head>\
+    <body style=&quot;text-align:center;&quot;>\
+    <h2>Sample Image Display</h2>\
+    <img src=&quot;file:///C:/Users/sd305/OneDrive/文档/sample.jpg&quot; width=&quot;500&quot; height=&quot;300&quot; alt=&quot;Sample Image&quot;>\
+    </body>\
+    </html>';">
+    Click Here to View Image
+    </a>
+
+    <br><br>
+
+    <!-- Iframe -->
+    <iframe id="myframe" width="600" height="400" style="border:2px solid black;">
+    </iframe>
+
+</body>
+</html>

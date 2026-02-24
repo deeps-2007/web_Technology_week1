@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Quiz Application</title>
+</head>
+
+<body>
+
+<h1 align="center">Online Quiz Application</h1>
+
+<table width="100%" border="1">
+<tr>
+
+    <!-- Left Section (Navigation + Hotspots) -->
+    <td width="25%" valign="top">
+
+        <h3>Navigation</h3>
+
+        <a href="#" onclick="loadContent('q1')">Question 1</a><br><br>
+        <a href="#" onclick="loadContent('q2')">Question 2</a><br><br>
+
+        <h3>Quiz Map (Hot Spots)</h3>
+
+        <!-- Updated Image Path -->
+        <img src="file:///C:/Users/sd305/Downloads/ChatGPT%20Image%20Feb%2024,%202026,%2009_52_00%20PM.png"
+             usemap="#quizmap"
+             width="200"
+             height="150">
+
+        <map name="quizmap">
+            <area shape="rect" coords="0,0,100,150"
+                  href="#" onclick="loadContent('q1')">
+            <area shape="rect" coords="100,0,200,150"
+                  href="#" onclick="loadContent('q2')">
+        </map>
+
+    </td>
+
+    <!-- Right Section (Frame using iframe) -->
+    <td width="75%">
+
+        <iframe id="contentFrame"
+                width="100%"
+                height="400"
+                style="border:2px solid black;">
+        </iframe>
+
+    </td>
+
+</tr>
+</table>
+
+<script>
+function loadContent(question) {
+
+    var frame = document.getElementById("contentFrame");
+
+    if(question === "q1") {
+        frame.srcdoc = `
+        <h2>Question 1</h2>
+        <p>Which language is used to create web pages?</p>
+        <ul>
+            <li>Python</li>
+            <li><b>HTML</b></li>
+            <li>C++</li>
+        </ul>`;
+    }
+
+    if(question === "q2") {
+        frame.srcdoc = `
+        <h2>Question 2</h2>
+        <p>Which tag is used to create hyperlinks?</p>
+        <ul>
+            <li>&lt;link&gt;</li>
+            <li><b>&lt;a&gt;</b></li>
+            <li>&lt;href&gt;</li>
+        </ul>`;
+    }
+}
+</script>
+
+</body>
+</html>
